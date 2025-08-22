@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { EventProvider } from './context/EventContext';
+import { EventProvider, useEvent } from './context/EventContext';
 import { Toaster } from './components/ui/toaster';
 import ServiceList from './components/ServiceList';
 import ServiceDetailModal from './components/ServiceDetailModal';
