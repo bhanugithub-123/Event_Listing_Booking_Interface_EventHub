@@ -112,9 +112,9 @@ export const mockServices = [
     availability: "Available",
     description: "Sustainable farm-to-table catering featuring organic, locally-sourced ingredients. Perfect for eco-conscious events and health-focused gatherings.",
     images: [
-      "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMTc2OTMzIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGR5PSIuM2VtIj5PcmdhbmljIEZvb2Q8L3RleHQ+PC9zdmc+",
-      "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMTg1YjI5Ii8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGR5PSIuM2VtIj5GYXJtIEZyZXNoPC90ZXh0Pjwvc3ZnPg==",
-      "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMzdhMDQ3Ii8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGR5PSIuM2VtIj5TdXN0YWluYWJsZTwvdGV4dD48L3N2Zz4="
+      "https://images.unsplash.com/photo-1700625915808-aba6f0253c2f?w=800&h=600&fit=crop&crop=center",
+      "https://images.pexels.com/photos/2111015/pexels-photo-2111015.jpeg?w=800&h=600&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1555244162-803834f70033?w=800&h=600&fit=crop&crop=center"
     ],
     features: ["Organic Ingredients", "Sustainable Practices", "Seasonal Menu", "Vegan Options"],
     availableDates: [
