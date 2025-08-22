@@ -35,7 +35,7 @@ const ServiceFilters = () => {
   // Apply filters when search term or filters change
   useEffect(() => {
     filterServices();
-  }, [searchTerm, filters, filterServices]);
+  }, [searchTerm, filters]);
 
   const handleFilterChange = (key, value) => {
     updateFilters({ [key]: value });
