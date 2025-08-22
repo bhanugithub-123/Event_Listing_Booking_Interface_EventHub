@@ -1,0 +1,145 @@
+// Mock data for Event Listing & Booking Interface
+
+export const mockServices = [
+  {
+    id: 1,
+    name: "Premium DJ Services",
+    category: "DJ",
+    price: 500,
+    rating: 4.8,
+    reviewCount: 124,
+    location: "New York",
+    availability: "Available",
+    description: "Professional DJ services for weddings, corporate events, and private parties. Top-quality sound equipment and extensive music library.",
+    images: [
+      "https://images.unsplash.com/photo-1571266028243-d220c9fe3709?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800&h=600&fit=crop"
+    ],
+    features: ["Sound System", "Lighting", "Microphones", "Music Library"],
+    availableDates: [
+      "2025-02-15", "2025-02-22", "2025-03-01", "2025-03-08", "2025-03-15"
+    ]
+  },
+  {
+    id: 2,
+    name: "Elite Wedding Photography",
+    category: "Photography",
+    price: 1200,
+    rating: 4.9,
+    reviewCount: 89,
+    location: "Los Angeles",
+    availability: "Available",
+    description: "Award-winning wedding and event photography. Capturing your special moments with artistic vision and professional expertise.",
+    images: [
+      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1519741497674-611481863552?w=800&h=600&fit=crop"
+    ],
+    features: ["Digital Gallery", "Print Package", "Drone Photography", "Same Day Preview"],
+    availableDates: [
+      "2025-02-14", "2025-02-21", "2025-02-28", "2025-03-07", "2025-03-14"
+    ]
+  },
+  {
+    id: 3,
+    name: "Gourmet Catering Solutions",
+    category: "Catering",
+    price: 45,
+    rating: 4.7,
+    reviewCount: 203,
+    location: "Chicago",
+    availability: "Busy",
+    description: "Premium catering services with locally sourced ingredients. Custom menus for any event size and dietary requirements.",
+    images: [
+      "https://images.unsplash.com/photo-1555244162-803834f70033?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&h=600&fit=crop"
+    ],
+    features: ["Custom Menu", "Dietary Options", "Service Staff", "Equipment Rental"],
+    availableDates: [
+      "2025-03-01", "2025-03-08", "2025-03-22", "2025-04-05", "2025-04-12"
+    ]
+  },
+  {
+    id: 4,
+    name: "Retro Vinyl DJ Experience",
+    category: "DJ",
+    price: 350,
+    rating: 4.6,
+    reviewCount: 67,
+    location: "Austin",
+    availability: "Available",
+    description: "Unique vinyl DJ experience bringing the authentic sound of classic records to modern events. Specializing in retro and vintage music.",
+    images: [
+      "https://images.unsplash.com/photo-1484876065684-b683cf17d276?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1571266028243-d220c9fe3709?w=800&h=600&fit=crop"
+    ],
+    features: ["Vinyl Collection", "Retro Setup", "Custom Playlist", "Atmosphere Lighting"],
+    availableDates: [
+      "2025-02-16", "2025-02-23", "2025-03-02", "2025-03-16", "2025-03-23"
+    ]
+  },
+  {
+    id: 5,
+    name: "Corporate Event Photography",
+    category: "Photography",
+    price: 800,
+    rating: 4.5,
+    reviewCount: 156,
+    location: "San Francisco",
+    availability: "Available",
+    description: "Professional corporate event photography services. Capturing conferences, meetings, and business celebrations with discretion and quality.",
+    images: [
+      "https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1541532713592-79a0317b6b77?w=800&h=600&fit=crop"
+    ],
+    features: ["Event Coverage", "Headshots", "Digital Delivery", "Social Media Package"],
+    availableDates: [
+      "2025-02-17", "2025-02-24", "2025-03-03", "2025-03-10", "2025-03-17"
+    ]
+  },
+  {
+    id: 6,
+    name: "Farm-to-Table Catering",
+    category: "Catering",
+    price: 65,
+    rating: 4.8,
+    reviewCount: 92,
+    location: "Portland",
+    availability: "Available",
+    description: "Sustainable farm-to-table catering featuring organic, locally-sourced ingredients. Perfect for eco-conscious events and health-focused gatherings.",
+    images: [
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1543353071-10c8c779ad5e?w=800&h=600&fit=crop"
+    ],
+    features: ["Organic Ingredients", "Sustainable Practices", "Seasonal Menu", "Vegan Options"],
+    availableDates: [
+      "2025-02-18", "2025-02-25", "2025-03-04", "2025-03-11", "2025-03-18"
+    ]
+  }
+];
+
+export const mockReviews = {
+  1: [
+    { id: 1, name: "Sarah Johnson", rating: 5, comment: "Amazing DJ! Made our wedding unforgettable.", date: "2024-12-15" },
+    { id: 2, name: "Mike Davis", rating: 4, comment: "Great music selection and professional setup.", date: "2024-12-10" },
+    { id: 3, name: "Emily Chen", rating: 5, comment: "Exceeded our expectations. Highly recommend!", date: "2024-12-05" }
+  ],
+  2: [
+    { id: 4, name: "Jessica Brown", rating: 5, comment: "Incredible photos! Captured every moment perfectly.", date: "2024-12-12" },
+    { id: 5, name: "David Wilson", rating: 5, comment: "Professional and creative. Love our wedding album!", date: "2024-12-08" },
+    { id: 6, name: "Lisa Garcia", rating: 4, comment: "Beautiful work and great to work with.", date: "2024-12-03" }
+  ],
+  3: [
+    { id: 7, name: "Robert Miller", rating: 5, comment: "Delicious food and excellent service!", date: "2024-12-14" },
+    { id: 8, name: "Amanda Taylor", rating: 4, comment: "Great variety and accommodated all dietary needs.", date: "2024-12-09" },
+    { id: 9, name: "Chris Anderson", rating: 5, comment: "Outstanding catering for our corporate event.", date: "2024-12-04" }
+  ]
+};
+
+export const locations = ["New York", "Los Angeles", "Chicago", "Austin", "San Francisco", "Portland"];
+export const categories = ["All", "DJ", "Photography", "Catering"];
