@@ -94,7 +94,7 @@ export const EventProvider = ({ children }) => {
   };
 
   const filterServices = () => {
-    let filtered = [...state.services];
+    let filtered = [...mockServices];
 
     // Filter by search term
     if (state.searchTerm) {
